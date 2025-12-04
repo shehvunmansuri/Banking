@@ -26,14 +26,6 @@ class Branch(models.Model):
     def __str__(self):
         return f"{self.branch_name} - {self.branch_code}"
     
-class Transaction(models.Model):
-    account = models.ForeignKey(Customer, on_delete=models.CASCADE)
-    transaction_type = models.CharField(max_length=50)
-    amount = models.DecimalField(max_digits=10, decimal_places=2)
-    timestamp = models.DateTimeField(auto_now_add=True)
-
-    def __str__(self):
-        return f"{self.transaction_type} of {self.amount} on {self.timestamp} for {self.account.account_number}"
     
 class Loan(models.Model):
     customer = models.ForeignKey(Customer, on_delete=models.CASCADE)
@@ -47,3 +39,40 @@ class Loan(models.Model):
     def __str__(self):
         return f"{self.loan_type} - {self.amount} - {self.customer.account_number}"
     
+
+class Employee(models.Model):
+    name = models.CharField(max_length=100)
+    email = models.EmailField(unique=True)
+    employee_id = models.CharField(max_length=20, unique=True)
+    position = models.CharField(max_length=100)
+    branch = models.ForeignKey(Branch, on_delete=models.CASCADE)
+    phone_number = models.CharField(max_length=10, unique=True)
+    address = models.TextField()
+    hire_date = models.DateField()
+    is_deleted = models.BooleanField(default=False)
+
+    def __str__(self):
+        return f"{self.name} - {self.employee_id} - {self.position}"
+    
+
+class Account(models.Model):
+    customer_name = models.ForeignKey(Customer, on_delete=models.CASCADE)
+    branch = models.ForeignKey(Branch, on_delete=models.CASCADE)
+    account_number = models.CharField(max_length=20, unique=True)
+    account_type = ("saving", "Savings"),("current", "Current"),("fixed","Fixed Deposit")
+    balance = models.DecimalField(max_digits=15, decimal_places=2)
+    opened_date = models.DateField(auto_now_add=True)
+    is_deleted = models.BooleanField(default=False)
+
+    def __str__(self):
+        return f"{self.account_number} - {self.account_type} - {self.customer_name.name}"
+    
+
+class Transaction(models.Model):
+    account = models.ForeignKey(Account, on_delete=models.CASCADE)
+    transaction_type = models.CharField(max_length=50)
+    amount = models.DecimalField(max_digits=10, decimal_places=2)
+    timestamp = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return f"{self.transaction_type} of {self.amount} on {self.timestamp} for {self.account.account_number}"
