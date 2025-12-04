@@ -1,0 +1,602 @@
+[
+    {
+        "branch_name": "Molina LLC",
+        "branch_code": "71439",
+        "address": "651 Taylor Pike Apt. 820\nEast Jeffrey, MO 11109",
+        "phone_number": "0014084698"
+    },
+    {
+        "branch_name": "Woods Group",
+        "branch_code": "64064",
+        "address": "27307 Chavez View\nRobinsonstad, SD 19465",
+        "phone_number": "0019897732"
+    },
+    {
+        "branch_name": "Phillips, Williams and Bolton",
+        "branch_code": "61791",
+        "address": "0208 Sloan Extension Suite 222\nRitterville, PW 14564",
+        "phone_number": "4453629930"
+    },
+    {
+        "branch_name": "Wilson-Smith",
+        "branch_code": "38638",
+        "address": "PSC 0105, Box 7559\nAPO AP 97423",
+        "phone_number": "1812638180"
+    },
+    {
+        "branch_name": "Weeks-Richards",
+        "branch_code": "64327",
+        "address": "070 Amber Junctions Apt. 462\nSnydertown, AK 20214",
+        "phone_number": "4929150131"
+    },
+    {
+        "branch_name": "Marshall, Doyle and Pollard",
+        "branch_code": "94941",
+        "address": "600 Gary Points\nSmithburgh, NH 01824",
+        "phone_number": "6849982569"
+    },
+    {
+        "branch_name": "Berg-Riley",
+        "branch_code": "11958",
+        "address": "479 Steven Loop Suite 932\nMitchelltown, WV 10213",
+        "phone_number": "4867283850"
+    },
+    {
+        "branch_name": "Walker, Figueroa and Mejia",
+        "branch_code": "56427",
+        "address": "81811 David Locks\nCuevaschester, AZ 29444",
+        "phone_number": "1244297862"
+    },
+    {
+        "branch_name": "Kelly, Johnson and Pena",
+        "branch_code": "89188",
+        "address": "3210 Christopher Brooks\nWest Christian, NC 54009",
+        "phone_number": "3806323039"
+    },
+    {
+        "branch_name": "Patterson Ltd",
+        "branch_code": "25650",
+        "address": "0322 Megan Radial Apt. 379\nCookhaven, FM 79680",
+        "phone_number": "1675258089"
+    },
+    {
+        "branch_name": "Crosby, Crawford and Hall",
+        "branch_code": "94259",
+        "address": "98667 Daniel Junctions\nCooperport, MI 02117",
+        "phone_number": "1653341184"
+    },
+    {
+        "branch_name": "Walsh Group",
+        "branch_code": "91196",
+        "address": "35642 Amber Tunnel Suite 297\nNorth Brandon, MT 98758",
+        "phone_number": "4179430746"
+    },
+    {
+        "branch_name": "Meyer-Martinez",
+        "branch_code": "51415",
+        "address": "38199 Deanna Field\nJeremymouth, MN 08444",
+        "phone_number": "9966200990"
+    },
+    {
+        "branch_name": "Ryan-Garrett",
+        "branch_code": "35284",
+        "address": "725 Linda Junction Apt. 042\nBobbyfurt, KS 68910",
+        "phone_number": "9816220365"
+    },
+    {
+        "branch_name": "Cameron-Wall",
+        "branch_code": "44308",
+        "address": "316 Stephen Ridges Apt. 782\nJoshuafurt, WA 44329",
+        "phone_number": "5929949834"
+    },
+    {
+        "branch_name": "Smith, Marshall and Roberts",
+        "branch_code": "20430",
+        "address": "182 Madison Shore\nNorth Jeffrey, ND 06432",
+        "phone_number": "4972458156"
+    },
+    {
+        "branch_name": "Jones Ltd",
+        "branch_code": "32957",
+        "address": "3725 Jasmine Road\nJoneschester, DC 48990",
+        "phone_number": "7463537169"
+    },
+    {
+        "branch_name": "Good, Gallegos and Ortega",
+        "branch_code": "67347",
+        "address": "1262 Lee Fords Apt. 504\nJohnsonview, PW 45610",
+        "phone_number": "0014074614"
+    },
+    {
+        "branch_name": "Nelson and Sons",
+        "branch_code": "72137",
+        "address": "9747 Joshua Gardens\nCharlesfurt, IA 20625",
+        "phone_number": "5502332268"
+    },
+    {
+        "branch_name": "Smith, Cortez and Vaughn",
+        "branch_code": "58836",
+        "address": "8584 Williams Union\nRonaldfort, KY 84441",
+        "phone_number": "2477306048"
+    },
+    {
+        "branch_name": "Green Inc",
+        "branch_code": "16172",
+        "address": "481 Thomas Tunnel Apt. 454\nEast Mark, MH 62304",
+        "phone_number": "4643854460"
+    },
+    {
+        "branch_name": "Lambert-Randall",
+        "branch_code": "83640",
+        "address": "3537 Michael Oval\nWest Sethhaven, OR 69013",
+        "phone_number": "6699256921"
+    },
+    {
+        "branch_name": "Lopez PLC",
+        "branch_code": "90926",
+        "address": "47416 Smith Lodge Suite 117\nPort Brandybury, UT 22351",
+        "phone_number": "0016069030"
+    },
+    {
+        "branch_name": "Peters LLC",
+        "branch_code": "28558",
+        "address": "4044 Jennifer Plaza Suite 363\nKatieside, IN 28682",
+        "phone_number": "7319359897"
+    },
+    {
+        "branch_name": "Lambert, Bush and Miller",
+        "branch_code": "70403",
+        "address": "481 David Junction Suite 698\nDanielland, AR 82171",
+        "phone_number": "5195561008"
+    },
+    {
+        "branch_name": "Frazier-Hayes",
+        "branch_code": "40762",
+        "address": "7622 Mark Islands\nNew Heather, HI 00725",
+        "phone_number": "8838150618"
+    },
+    {
+        "branch_name": "Davis, Phillips and Phelps",
+        "branch_code": "74474",
+        "address": "958 John Pine\nTimothyhaven, OK 78709",
+        "phone_number": "9655562776"
+    },
+    {
+        "branch_name": "Campbell, Robertson and Williams",
+        "branch_code": "59582",
+        "address": "501 Romero Mount Apt. 720\nJohnstad, PA 24168",
+        "phone_number": "5964636537"
+    },
+    {
+        "branch_name": "Washington Group",
+        "branch_code": "84882",
+        "address": "783 Tucker Forest\nEdwardsside, TN 67527",
+        "phone_number": "1447306558"
+    },
+    {
+        "branch_name": "Miller, Roberson and Simpson",
+        "branch_code": "83589",
+        "address": "0801 Edward Wall\nNew Alicia, MT 73852",
+        "phone_number": "4666984288"
+    },
+    {
+        "branch_name": "Jackson-Garcia",
+        "branch_code": "55442",
+        "address": "63551 Nguyen Lakes\nRiveraville, WA 90620",
+        "phone_number": "1357941430"
+    },
+    {
+        "branch_name": "Gray Inc",
+        "branch_code": "39136",
+        "address": "62695 Phillip Ford Apt. 045\nRandallland, MN 01692",
+        "phone_number": "6219955336"
+    },
+    {
+        "branch_name": "Alexander LLC",
+        "branch_code": "95956",
+        "address": "879 Craig Port\nPort Nicholas, OH 03670",
+        "phone_number": "0019425028"
+    },
+    {
+        "branch_name": "Boyd Inc",
+        "branch_code": "98211",
+        "address": "02688 Daniel Roads Apt. 660\nPeterside, NJ 32867",
+        "phone_number": "3863579509"
+    },
+    {
+        "branch_name": "Walker LLC",
+        "branch_code": "59202",
+        "address": "8939 Joel Rapid Suite 856\nWest Williamstad, HI 79301",
+        "phone_number": "1747425218"
+    },
+    {
+        "branch_name": "Taylor-Pena",
+        "branch_code": "32927",
+        "address": "82682 Julie Fords\nJessebury, AR 95389",
+        "phone_number": "4558753451"
+    },
+    {
+        "branch_name": "Spencer and Sons",
+        "branch_code": "63976",
+        "address": "29391 Bonilla Roads Apt. 819\nEast Davidfort, NY 63683",
+        "phone_number": "1510994467"
+    },
+    {
+        "branch_name": "Hamilton-Horton",
+        "branch_code": "70377",
+        "address": "18212 Allen Station Apt. 124\nCarolview, OR 49125",
+        "phone_number": "0019478615"
+    },
+    {
+        "branch_name": "Johnson-Ibarra",
+        "branch_code": "79688",
+        "address": "632 Jacobs Park\nDanielchester, MN 13325",
+        "phone_number": "1595941804"
+    },
+    {
+        "branch_name": "Taylor Inc",
+        "branch_code": "22562",
+        "address": "11912 Robin Rapid\nBrianhaven, MI 41589",
+        "phone_number": "9312611505"
+    },
+    {
+        "branch_name": "Cunningham PLC",
+        "branch_code": "56438",
+        "address": "494 Garrett Harbors\nWest Kylemouth, UT 27523",
+        "phone_number": "3148060926"
+    },
+    {
+        "branch_name": "Keller, Harrington and Rivera",
+        "branch_code": "21688",
+        "address": "0989 Moore Port\nBradleytown, NE 76810",
+        "phone_number": "1980986338"
+    },
+    {
+        "branch_name": "Marsh, Curtis and Luna",
+        "branch_code": "16484",
+        "address": "31361 Eric Trafficway\nConradborough, OR 61354",
+        "phone_number": "0016262923"
+    },
+    {
+        "branch_name": "Wilson, Castro and Terry",
+        "branch_code": "56331",
+        "address": "2535 Mendoza Rapid\nJamieton, PW 59699",
+        "phone_number": "7178828034"
+    },
+    {
+        "branch_name": "Banks, Decker and Woods",
+        "branch_code": "16888",
+        "address": "802 James Expressway Apt. 460\nMckinneystad, MO 32310",
+        "phone_number": "6293109659"
+    },
+    {
+        "branch_name": "Snow Ltd",
+        "branch_code": "48318",
+        "address": "809 Foley Plaza\nJordanfort, VA 24880",
+        "phone_number": "7399129425"
+    },
+    {
+        "branch_name": "Bush and Sons",
+        "branch_code": "56803",
+        "address": "45037 White Heights\nBarrymouth, MP 40916",
+        "phone_number": "7894644307"
+    },
+    {
+        "branch_name": "Casey-Melton",
+        "branch_code": "91138",
+        "address": "35218 Brian Islands\nWest Melanie, WV 67456",
+        "phone_number": "7405587427"
+    },
+    {
+        "branch_name": "Williams, Stafford and Wells",
+        "branch_code": "95589",
+        "address": "182 Robertson Wells Suite 079\nThomasfurt, NH 49274",
+        "phone_number": "6598047060"
+    },
+    {
+        "branch_name": "Lee, Harrison and King",
+        "branch_code": "38940",
+        "address": "59424 Knight View Suite 778\nEricmouth, DC 70339",
+        "phone_number": "5648153060"
+    },
+    {
+        "branch_name": "Mcdonald, Flores and Hall",
+        "branch_code": "84096",
+        "address": "77515 Jessica Court\nNorth Dana, MS 70090",
+        "phone_number": "4614965648"
+    },
+    {
+        "branch_name": "Osborne, Simmons and Cummings",
+        "branch_code": "35642",
+        "address": "8557 Webb Loaf\nSouth Denise, KY 03192",
+        "phone_number": "5947066488"
+    },
+    {
+        "branch_name": "Cruz LLC",
+        "branch_code": "13238",
+        "address": "1421 Larson Points\nNew Bonniemouth, VI 37347",
+        "phone_number": "0019324399"
+    },
+    {
+        "branch_name": "Newton-Mccoy",
+        "branch_code": "42323",
+        "address": "162 Ryan Points Suite 651\nJosephhaven, IA 56803",
+        "phone_number": "8868935696"
+    },
+    {
+        "branch_name": "Roman-Jones",
+        "branch_code": "97316",
+        "address": "2583 Kimberly Mountain\nRodgersstad, PW 36691",
+        "phone_number": "0016063604"
+    },
+    {
+        "branch_name": "Shaffer, Rivers and White",
+        "branch_code": "15648",
+        "address": "3749 Taylor Heights Suite 354\nHickmanchester, GU 09977",
+        "phone_number": "0015007289"
+    },
+    {
+        "branch_name": "Norris-Bryant",
+        "branch_code": "92216",
+        "address": "490 Collier Brooks\nPort Kayla, DC 70945",
+        "phone_number": "6943970863"
+    },
+    {
+        "branch_name": "Roberts Inc",
+        "branch_code": "99125",
+        "address": "58616 David Tunnel\nLogantown, WI 51102",
+        "phone_number": "4477462558"
+    },
+    {
+        "branch_name": "Wilson Inc",
+        "branch_code": "41566",
+        "address": "267 Judith Knoll Suite 736\nLake Alyssaland, IL 01464",
+        "phone_number": "2456846236"
+    },
+    {
+        "branch_name": "Hall, Simmons and Baker",
+        "branch_code": "87454",
+        "address": "Unit 5874 Box 1045\nDPO AE 68084",
+        "phone_number": "1682341276"
+    },
+    {
+        "branch_name": "Clark-Davis",
+        "branch_code": "36442",
+        "address": "58605 Johnson Place\nPerkinsfort, HI 76498",
+        "phone_number": "8706302138"
+    },
+    {
+        "branch_name": "Smith Inc",
+        "branch_code": "48313",
+        "address": "USCGC Williams\nFPO AA 60132",
+        "phone_number": "9649694117"
+    },
+    {
+        "branch_name": "Sanchez-Williams",
+        "branch_code": "75507",
+        "address": "024 Aaron Mountains Suite 404\nSmithshire, IA 49731",
+        "phone_number": "0018198422"
+    },
+    {
+        "branch_name": "Ward-Simpson",
+        "branch_code": "81227",
+        "address": "352 Debra Ramp Apt. 158\nKristenshire, VI 32300",
+        "phone_number": "2467256700"
+    },
+    {
+        "branch_name": "Stout PLC",
+        "branch_code": "88636",
+        "address": "19773 Monica Motorway Apt. 999\nLake Jasonland, HI 82418",
+        "phone_number": "2808174581"
+    },
+    {
+        "branch_name": "Graham, Johnson and Howe",
+        "branch_code": "19491",
+        "address": "08863 Bobby Unions\nWest Teresamouth, OR 36483",
+        "phone_number": "6998072759"
+    },
+    {
+        "branch_name": "Gross Inc",
+        "branch_code": "37194",
+        "address": "8995 Jerry Vista Apt. 056\nSouth Amyshire, NV 09732",
+        "phone_number": "1259487319"
+    },
+    {
+        "branch_name": "Flores Inc",
+        "branch_code": "50627",
+        "address": "5949 Campbell Oval\nEast Cindy, MN 10238",
+        "phone_number": "3853727553"
+    },
+    {
+        "branch_name": "Walsh-Trujillo",
+        "branch_code": "21089",
+        "address": "5144 Peter Walks Apt. 934\nNew Andrea, NE 12417",
+        "phone_number": "2462944866"
+    },
+    {
+        "branch_name": "Wu PLC",
+        "branch_code": "21444",
+        "address": "18027 Garcia Mission Apt. 622\nWest Lauren, AZ 29796",
+        "phone_number": "6084602093"
+    },
+    {
+        "branch_name": "Walton Ltd",
+        "branch_code": "61253",
+        "address": "7540 Matthew Roads Suite 962\nEmmaville, FL 04928",
+        "phone_number": "1622566318"
+    },
+    {
+        "branch_name": "Pierce, Hernandez and Weaver",
+        "branch_code": "97904",
+        "address": "161 Austin Mission\nPort Kristen, CT 67510",
+        "phone_number": "2386035788"
+    },
+    {
+        "branch_name": "King-Wilson",
+        "branch_code": "28729",
+        "address": "52955 Stephanie Prairie\nLewisbury, DC 89638",
+        "phone_number": "7395137421"
+    },
+    {
+        "branch_name": "Walker PLC",
+        "branch_code": "59016",
+        "address": "404 Young Islands\nLake Vickie, PW 27468",
+        "phone_number": "4447599062"
+    },
+    {
+        "branch_name": "Valencia-Weaver",
+        "branch_code": "43334",
+        "address": "5774 Brittany Points Apt. 238\nNew Donnaport, FM 84377",
+        "phone_number": "5942444798"
+    },
+    {
+        "branch_name": "Fleming-Hoffman",
+        "branch_code": "97448",
+        "address": "5272 Berry Square Apt. 281\nCharlesbury, CT 39276",
+        "phone_number": "3039799073"
+    },
+    {
+        "branch_name": "Melton-Lopez",
+        "branch_code": "70934",
+        "address": "0483 Graves Loop\nSouth Kristina, ME 96997",
+        "phone_number": "3029761931"
+    },
+    {
+        "branch_name": "Powell-Graham",
+        "branch_code": "42804",
+        "address": "8091 Cunningham Union\nChristineborough, KS 28655",
+        "phone_number": "6098009574"
+    },
+    {
+        "branch_name": "Beck-Compton",
+        "branch_code": "77407",
+        "address": "55512 Yoder Way Suite 016\nWest Christopherborough, CO 62261",
+        "phone_number": "7868998719"
+    },
+    {
+        "branch_name": "Bennett, Gonzales and Ford",
+        "branch_code": "50466",
+        "address": "USS Bowers\nFPO AE 10356",
+        "phone_number": "8028440742"
+    },
+    {
+        "branch_name": "Lewis-Cook",
+        "branch_code": "11622",
+        "address": "51346 Mcdonald Ferry\nWest Michaelfort, PR 58029",
+        "phone_number": "1826657391"
+    },
+    {
+        "branch_name": "Davis PLC",
+        "branch_code": "53406",
+        "address": "438 Phyllis Junctions Apt. 359\nNorth Susantown, GA 32346",
+        "phone_number": "1370329017"
+    },
+    {
+        "branch_name": "Haynes-Dickerson",
+        "branch_code": "63972",
+        "address": "Unit 4674 Box 0750\nDPO AA 48531",
+        "phone_number": "1474528428"
+    },
+    {
+        "branch_name": "Mccarthy, Ashley and Williams",
+        "branch_code": "14621",
+        "address": "3175 Marissa Tunnel Suite 451\nSouth Lisa, VA 96784",
+        "phone_number": "6512514856"
+    },
+    {
+        "branch_name": "Williams-Martin",
+        "branch_code": "75550",
+        "address": "7837 Shelby Highway\nChasestad, ID 51667",
+        "phone_number": "8994053722"
+    },
+    {
+        "branch_name": "Harmon PLC",
+        "branch_code": "91027",
+        "address": "60202 Martin Groves Apt. 803\nBrianburgh, MO 25659",
+        "phone_number": "2808069511"
+    },
+    {
+        "branch_name": "Wells Group",
+        "branch_code": "86868",
+        "address": "87986 Tyler Burg\nSouth Amyville, TX 16571",
+        "phone_number": "4183822764"
+    },
+    {
+        "branch_name": "Solomon-Lambert",
+        "branch_code": "81490",
+        "address": "196 Collier Pike\nSouth Nicholasstad, IN 56567",
+        "phone_number": "8044728701"
+    },
+    {
+        "branch_name": "Lee and Sons",
+        "branch_code": "91825",
+        "address": "942 Mendoza Gardens Suite 868\nRobinchester, VA 06875",
+        "phone_number": "7284739644"
+    },
+    {
+        "branch_name": "Graves, White and Williams",
+        "branch_code": "71422",
+        "address": "8425 White Springs Apt. 940\nLake Josephfurt, FM 15243",
+        "phone_number": "8789855555"
+    },
+    {
+        "branch_name": "Todd-Todd",
+        "branch_code": "74434",
+        "address": "94565 Novak Forge Suite 222\nGarciatown, AK 88135",
+        "phone_number": "1700418112"
+    },
+    {
+        "branch_name": "Mcdonald-Hunt",
+        "branch_code": "70868",
+        "address": "8417 Nathan Cove\nJohnburgh, PR 69346",
+        "phone_number": "6784769871"
+    },
+    {
+        "branch_name": "Smith-Smith",
+        "branch_code": "73171",
+        "address": "6873 Jeremy Islands\nSouth Brianna, RI 91402",
+        "phone_number": "3985171237"
+    },
+    {
+        "branch_name": "Mayo-Beasley",
+        "branch_code": "69345",
+        "address": "28038 Harper Junction Apt. 553\nKennethview, WV 84625",
+        "phone_number": "5667122988"
+    },
+    {
+        "branch_name": "Frey PLC",
+        "branch_code": "43932",
+        "address": "9357 Barton Terrace\nNew Danielshire, TX 18612",
+        "phone_number": "8315034121"
+    },
+    {
+        "branch_name": "Lynch-Glass",
+        "branch_code": "87794",
+        "address": "27013 Huber Via\nAndrewbury, KS 51385",
+        "phone_number": "3715212897"
+    },
+    {
+        "branch_name": "Sutton-Kennedy",
+        "branch_code": "73706",
+        "address": "42705 John Park\nMarkside, NJ 61283",
+        "phone_number": "0013758459"
+    },
+    {
+        "branch_name": "Tran, Scott and Cruz",
+        "branch_code": "62553",
+        "address": "8724 Henry Fields\nForbeschester, WA 59277",
+        "phone_number": "0014896763"
+    },
+    {
+        "branch_name": "Schneider-Farley",
+        "branch_code": "68816",
+        "address": "1101 Hanna Squares\nPort Julie, MT 89342",
+        "phone_number": "0018349854"
+    },
+    {
+        "branch_name": "Foster-Schneider",
+        "branch_code": "99528",
+        "address": "Unit 3589 Box 6715\nDPO AA 89480",
+        "phone_number": "2702650559"
+    }
+]
