@@ -56,10 +56,16 @@ class Employee(models.Model):
     
 
 class Account(models.Model):
+    ACCOUNT_TYPES = [
+        ("Savings", "Savings"),
+        ("Checking", "Checking"),
+        ("Business", "Business"),
+        ("Joint", "Joint"),
+    ]
     customer_name = models.ForeignKey(Customer, on_delete=models.CASCADE)
     branch = models.ForeignKey(Branch, on_delete=models.CASCADE)
-    account_number = models.CharField(max_length=20, unique=True)
-    account_type = ("saving", "Savings"),("current", "Current"),("fixed","Fixed Deposit")
+    account_number = models.CharField(max_length=200, unique=True)
+    account_type = models.CharField(max_length=20, choices=ACCOUNT_TYPES, default="Savings")
     balance = models.DecimalField(max_digits=15, decimal_places=2)
     opened_date = models.DateField(auto_now_add=True)
     is_deleted = models.BooleanField(default=False)

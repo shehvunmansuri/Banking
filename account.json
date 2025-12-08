@@ -1,0 +1,502 @@
+[
+    {
+        "account_number": "ACCT3474286",
+        "account_type": "Business",
+        "balance": 5926.64
+    },
+    {
+        "account_number": "ACCT8017349",
+        "account_type": "Business",
+        "balance": 3339.28
+    },
+    {
+        "account_number": "ACCT0509363",
+        "account_type": "Checking",
+        "balance": 7078.93
+    },
+    {
+        "account_number": "ACCT6060450",
+        "account_type": "Joint",
+        "balance": 6400.67
+    },
+    {
+        "account_number": "ACCT8614313",
+        "account_type": "Savings",
+        "balance": 4608.26
+    },
+    {
+        "account_number": "ACCT5212669",
+        "account_type": "Checking",
+        "balance": 2230.19
+    },
+    {
+        "account_number": "ACCT2304738",
+        "account_type": "Savings",
+        "balance": 9598.14
+    },
+    {
+        "account_number": "ACCT4838851",
+        "account_type": "Checking",
+        "balance": 4644.49
+    },
+    {
+        "account_number": "ACCT5585574",
+        "account_type": "Business",
+        "balance": 2977.0
+    },
+    {
+        "account_number": "ACCT6126138",
+        "account_type": "Checking",
+        "balance": 3298.56
+    },
+    {
+        "account_number": "ACCT1797327",
+        "account_type": "Business",
+        "balance": 1653.11
+    },
+    {
+        "account_number": "ACCT9654712",
+        "account_type": "Savings",
+        "balance": 6467.98
+    },
+    {
+        "account_number": "ACCT8255111",
+        "account_type": "Savings",
+        "balance": 9232.97
+    },
+    {
+        "account_number": "ACCT1888771",
+        "account_type": "Savings",
+        "balance": 3877.93
+    },
+    {
+        "account_number": "ACCT8407807",
+        "account_type": "Business",
+        "balance": 1923.68
+    },
+    {
+        "account_number": "ACCT1417715",
+        "account_type": "Savings",
+        "balance": 490.08
+    },
+    {
+        "account_number": "ACCT5984590",
+        "account_type": "Checking",
+        "balance": 1878.57
+    },
+    {
+        "account_number": "ACCT7369888",
+        "account_type": "Checking",
+        "balance": 6981.17
+    },
+    {
+        "account_number": "ACCT4334946",
+        "account_type": "Savings",
+        "balance": 872.21
+    },
+    {
+        "account_number": "ACCT7202056",
+        "account_type": "Savings",
+        "balance": 8136.76
+    },
+    {
+        "account_number": "ACCT1991062",
+        "account_type": "Checking",
+        "balance": 6024.95
+    },
+    {
+        "account_number": "ACCT4217879",
+        "account_type": "Business",
+        "balance": 130.33
+    },
+    {
+        "account_number": "ACCT4142380",
+        "account_type": "Checking",
+        "balance": 1018.17
+    },
+    {
+        "account_number": "ACCT9968775",
+        "account_type": "Joint",
+        "balance": 2209.37
+    },
+    {
+        "account_number": "ACCT9969101",
+        "account_type": "Savings",
+        "balance": 5652.57
+    },
+    {
+        "account_number": "ACCT9862915",
+        "account_type": "Checking",
+        "balance": 4317.54
+    },
+    {
+        "account_number": "ACCT1147651",
+        "account_type": "Savings",
+        "balance": 3531.4
+    },
+    {
+        "account_number": "ACCT4867685",
+        "account_type": "Joint",
+        "balance": 7329.1
+    },
+    {
+        "account_number": "ACCT8547091",
+        "account_type": "Checking",
+        "balance": 9294.25
+    },
+    {
+        "account_number": "ACCT6376088",
+        "account_type": "Business",
+        "balance": 571.03
+    },
+    {
+        "account_number": "ACCT9507251",
+        "account_type": "Joint",
+        "balance": 6104.45
+    },
+    {
+        "account_number": "ACCT1534565",
+        "account_type": "Joint",
+        "balance": 2047.07
+    },
+    {
+        "account_number": "ACCT8488293",
+        "account_type": "Business",
+        "balance": 4928.09
+    },
+    {
+        "account_number": "ACCT2523218",
+        "account_type": "Savings",
+        "balance": 5362.62
+    },
+    {
+        "account_number": "ACCT4149815",
+        "account_type": "Savings",
+        "balance": 2328.03
+    },
+    {
+        "account_number": "ACCT9746814",
+        "account_type": "Savings",
+        "balance": 1121.16
+    },
+    {
+        "account_number": "ACCT6142854",
+        "account_type": "Checking",
+        "balance": 6035.07
+    },
+    {
+        "account_number": "ACCT1598327",
+        "account_type": "Checking",
+        "balance": 933.64
+    },
+    {
+        "account_number": "ACCT5248517",
+        "account_type": "Joint",
+        "balance": 4201.4
+    },
+    {
+        "account_number": "ACCT0870859",
+        "account_type": "Checking",
+        "balance": 8924.68
+    },
+    {
+        "account_number": "ACCT1654698",
+        "account_type": "Joint",
+        "balance": 9782.3
+    },
+    {
+        "account_number": "ACCT5426027",
+        "account_type": "Savings",
+        "balance": 1773.61
+    },
+    {
+        "account_number": "ACCT5238181",
+        "account_type": "Business",
+        "balance": 7821.67
+    },
+    {
+        "account_number": "ACCT6398414",
+        "account_type": "Joint",
+        "balance": 117.36
+    },
+    {
+        "account_number": "ACCT5122491",
+        "account_type": "Joint",
+        "balance": 752.1
+    },
+    {
+        "account_number": "ACCT7667726",
+        "account_type": "Business",
+        "balance": 3871.12
+    },
+    {
+        "account_number": "ACCT9252606",
+        "account_type": "Joint",
+        "balance": 2402.08
+    },
+    {
+        "account_number": "ACCT2707848",
+        "account_type": "Checking",
+        "balance": 4454.07
+    },
+    {
+        "account_number": "ACCT1267614",
+        "account_type": "Checking",
+        "balance": 6365.85
+    },
+    {
+        "account_number": "ACCT1286075",
+        "account_type": "Checking",
+        "balance": 5076.43
+    },
+    {
+        "account_number": "ACCT6737627",
+        "account_type": "Savings",
+        "balance": 9831.59
+    },
+    {
+        "account_number": "ACCT0248200",
+        "account_type": "Joint",
+        "balance": 9799.86
+    },
+    {
+        "account_number": "ACCT7619068",
+        "account_type": "Business",
+        "balance": 9158.53
+    },
+    {
+        "account_number": "ACCT7649612",
+        "account_type": "Business",
+        "balance": 8689.4
+    },
+    {
+        "account_number": "ACCT8952103",
+        "account_type": "Business",
+        "balance": 1574.61
+    },
+    {
+        "account_number": "ACCT5628423",
+        "account_type": "Business",
+        "balance": 6123.81
+    },
+    {
+        "account_number": "ACCT7825115",
+        "account_type": "Joint",
+        "balance": 4977.41
+    },
+    {
+        "account_number": "ACCT9250731",
+        "account_type": "Joint",
+        "balance": 3167.27
+    },
+    {
+        "account_number": "ACCT2160040",
+        "account_type": "Savings",
+        "balance": 2453.26
+    },
+    {
+        "account_number": "ACCT6163215",
+        "account_type": "Joint",
+        "balance": 1352.48
+    },
+    {
+        "account_number": "ACCT8129016",
+        "account_type": "Checking",
+        "balance": 126.43
+    },
+    {
+        "account_number": "ACCT5607113",
+        "account_type": "Checking",
+        "balance": 5151.89
+    },
+    {
+        "account_number": "ACCT4298902",
+        "account_type": "Joint",
+        "balance": 5367.41
+    },
+    {
+        "account_number": "ACCT9285756",
+        "account_type": "Joint",
+        "balance": 6073.66
+    },
+    {
+        "account_number": "ACCT7291066",
+        "account_type": "Checking",
+        "balance": 6068.42
+    },
+    {
+        "account_number": "ACCT1360668",
+        "account_type": "Business",
+        "balance": 2713.4
+    },
+    {
+        "account_number": "ACCT4776142",
+        "account_type": "Checking",
+        "balance": 5427.45
+    },
+    {
+        "account_number": "ACCT4551259",
+        "account_type": "Business",
+        "balance": 6699.07
+    },
+    {
+        "account_number": "ACCT1487568",
+        "account_type": "Savings",
+        "balance": 200.01
+    },
+    {
+        "account_number": "ACCT1867105",
+        "account_type": "Joint",
+        "balance": 3612.25
+    },
+    {
+        "account_number": "ACCT4424970",
+        "account_type": "Checking",
+        "balance": 9144.37
+    },
+    {
+        "account_number": "ACCT9427301",
+        "account_type": "Savings",
+        "balance": 3563.26
+    },
+    {
+        "account_number": "ACCT3562897",
+        "account_type": "Savings",
+        "balance": 531.26
+    },
+    {
+        "account_number": "ACCT5424388",
+        "account_type": "Savings",
+        "balance": 2466.72
+    },
+    {
+        "account_number": "ACCT6075414",
+        "account_type": "Savings",
+        "balance": 8138.85
+    },
+    {
+        "account_number": "ACCT3462931",
+        "account_type": "Business",
+        "balance": 6444.53
+    },
+    {
+        "account_number": "ACCT0622387",
+        "account_type": "Business",
+        "balance": 4526.41
+    },
+    {
+        "account_number": "ACCT5282182",
+        "account_type": "Checking",
+        "balance": 3738.71
+    },
+    {
+        "account_number": "ACCT8526757",
+        "account_type": "Joint",
+        "balance": 4727.92
+    },
+    {
+        "account_number": "ACCT5866924",
+        "account_type": "Savings",
+        "balance": 9364.12
+    },
+    {
+        "account_number": "ACCT6945367",
+        "account_type": "Business",
+        "balance": 5619.28
+    },
+    {
+        "account_number": "ACCT3427896",
+        "account_type": "Joint",
+        "balance": 8231.2
+    },
+    {
+        "account_number": "ACCT9108886",
+        "account_type": "Joint",
+        "balance": 8662.51
+    },
+    {
+        "account_number": "ACCT0602752",
+        "account_type": "Business",
+        "balance": 8704.05
+    },
+    {
+        "account_number": "ACCT5086990",
+        "account_type": "Joint",
+        "balance": 3779.26
+    },
+    {
+        "account_number": "ACCT6127244",
+        "account_type": "Savings",
+        "balance": 339.65
+    },
+    {
+        "account_number": "ACCT8882202",
+        "account_type": "Savings",
+        "balance": 8969.65
+    },
+    {
+        "account_number": "ACCT6199746",
+        "account_type": "Checking",
+        "balance": 310.56
+    },
+    {
+        "account_number": "ACCT3399780",
+        "account_type": "Business",
+        "balance": 7863.78
+    },
+    {
+        "account_number": "ACCT3293882",
+        "account_type": "Joint",
+        "balance": 2402.11
+    },
+    {
+        "account_number": "ACCT3891669",
+        "account_type": "Checking",
+        "balance": 6355.36
+    },
+    {
+        "account_number": "ACCT4797319",
+        "account_type": "Joint",
+        "balance": 167.44
+    },
+    {
+        "account_number": "ACCT4720437",
+        "account_type": "Savings",
+        "balance": 3886.57
+    },
+    {
+        "account_number": "ACCT0984589",
+        "account_type": "Savings",
+        "balance": 3448.05
+    },
+    {
+        "account_number": "ACCT7996524",
+        "account_type": "Checking",
+        "balance": 4861.82
+    },
+    {
+        "account_number": "ACCT5183241",
+        "account_type": "Savings",
+        "balance": 8769.35
+    },
+    {
+        "account_number": "ACCT3091840",
+        "account_type": "Business",
+        "balance": 7901.04
+    },
+    {
+        "account_number": "ACCT1776180",
+        "account_type": "Business",
+        "balance": 5915.39
+    },
+    {
+        "account_number": "ACCT0194391",
+        "account_type": "Joint",
+        "balance": 7288.56
+    },
+    {
+        "account_number": "ACCT4345888",
+        "account_type": "Checking",
+        "balance": 4870.56
+    }
+]
